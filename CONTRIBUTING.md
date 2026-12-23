@@ -2,7 +2,7 @@
 
 ## Local setup
 
-1. Install Node.js 20 or later and Yarn 1.x.
+1. Install Node.js 22 or later and Yarn 1.x.
 2. Install dependencies in `backend/` and `frontend/`.
 3. Copy both committed environment examples.
 4. Set a local JWT secret and public Mapbox token.

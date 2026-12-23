@@ -91,7 +91,7 @@ map-depo/
 
 ### Prerequisites
 
-- Node.js 20 or later
+- Node.js 22 or later
 - Yarn 1.x, available directly or through Corepack
 - A public [Mapbox access token](https://account.mapbox.com/access-tokens/)
 
